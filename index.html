@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Autoservicio Lola en C. María la Talegona, Poniente Nte., 14005 Córdoba. Alimentación y mercado en Poniente Norte, Córdoba. Teléfono 645 48 98 87.">
+<meta name="theme-color" content="#f8faf5">
+<title>Autoservicio Lola | Alimentación y mercado en Córdoba</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  :root{--accent:#b9c99a;--accent-2:#eef3e5;--wash:#f8faf5;--accent-deep:#33382b;}
+  .eyebrow,.hero-note span,.point-mark,.service-num{color:var(--accent-deep)}
+  .hero-note span{background:var(--accent)}
+</style>
+</head>
+<body>
+<div class="progress" id="progressBar" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="nav container">
+    <a class="brand" href="#inicio"><span class="brand-mark">A</span><span>Autoservicio Lola</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#servicios">Servicios</a>
+      <a href="#sobre">El local</a>
+      <a href="#contacto">Contacto</a>
+      <a class="nav-phone" href="tel:+34645489887">Llamar</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Poniente Norte · Córdoba</p>
+        <h1>Producto fresco, <em>de los de siempre</em>.</h1>
+        <p class="hero-lead">Fruta, verdura, carne y despensa de calidad, seleccionadas cada día y con el trato de mercado de barrio.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://wa.me/34645489887" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+          <a class="btn btn-outline" href="tel:+34645489887">Llamar al 645 48 98 87</a>
+        </div>
+        <p class="hero-note"><span></span>Fresco cada día · De barrio</p>
+      </div>
+
+      <aside class="hero-card reveal d2">
+        <div class="hero-card-top">
+          <div class="big-mark">A</div>
+          <div class="badge">Alimentación y mercado</div>
+        </div>
+        <ul class="info-list">
+          <li><span class="ico">📍</span><div><strong>Dirección</strong>C. María la Talegona, Poniente Nte., 14005 Córdoba</div></li>
+          <li><span class="ico">📞</span><div><strong>Teléfono</strong><a href="tel:+34645489887">645 48 98 87</a></div></li>
+          <li><span class="ico">🕒</span><div><strong>Horario</strong>Llámanos o escríbenos y te confirmamos el horario.</div></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <div class="local-strip">
+    <div class="container">
+      <p>En el barrio, cerca de ti, con trato directo.</p>
+      <div class="chips">
+        <span class="chip">Poniente Norte</span>
+        <span class="chip">Tienda de alimentación</span>
+        <span class="chip">Atención cercana</span>
+      </div>
+    </div>
+  </div>
+
+  <section class="section" id="servicios">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Lo que hacemos</p>
+        <h2>Servicios para el <em>día a día</em></h2>
+        <p>Lo esencial, bien hecho. Si tienes alguna consulta, escríbenos y te respondemos lo antes posible.</p>
+      </div>
+      <div class="services-grid">
+        <article class="service reveal d1">
+          <div class="service-num">01</div>
+          <h3>Producto fresco diario</h3>
+          <p>Un servicio cercano, con atención tranquila y el cuidado que se nota en los detalles.</p>
+        </article>
+        <article class="service reveal d2">
+          <div class="service-num">02</div>
+          <h3>Selección y corte a medida</h3>
+          <p>Un servicio cercano, con atención tranquila y el cuidado que se nota en los detalles.</p>
+        </article>
+        <article class="service reveal d3">
+          <div class="service-num">03</div>
+          <h3>Despensa y comestibles</h3>
+          <p>Un servicio cercano, con atención tranquila y el cuidado que se nota en los detalles.</p>
+        </article>
+        <article class="service reveal d4">
+          <div class="service-num">04</div>
+          <h3>Atención personalizada</h3>
+          <p>Un servicio cercano, con atención tranquila y el cuidado que se nota en los detalles.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="sobre">
+    <div class="container about-wrap">
+      <div class="about-panel reveal">
+        <p class="eyebrow">Cerca de ti</p>
+        <h2>Un sitio de barrio, <em>de confianza</em></h2>
+        <p>Estamos en Poniente Norte, para que tengas cerca un sitio donde te atiendan bien y sin complicaciones.</p>
+        <p>Nos gusta hacer las cosas con calma, explicar lo que haga falta y que salgas con la sensación de haber elegido bien.</p>
+      </div>
+      <div class="about-points">
+          <div class="point reveal d1">
+            <div class="point-mark">1</div>
+            <div>
+              <h3>Te acercas al local</h3>
+              <p>Te atendemos con claridad y sin prisas, para que sepas en todo momento qué esperar.</p>
+            </div>
+          </div>
+          <div class="point reveal d2">
+            <div class="point-mark">2</div>
+            <div>
+              <h3>Eliges lo más fresco</h3>
+              <p>Te atendemos con claridad y sin prisas, para que sepas en todo momento qué esperar.</p>
+            </div>
+          </div>
+          <div class="point reveal d3">
+            <div class="point-mark">3</div>
+            <div>
+              <h3>Sales con lo justo y bueno</h3>
+              <p>Te atendemos con claridad y sin prisas, para que sepas en todo momento qué esperar.</p>
+            </div>
+          </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contacto">
+    <div class="container contact-wrap">
+      <div class="contact-card reveal">
+        <p class="eyebrow">Contacto</p>
+        <h2>Estamos <em>a un mensaje</em></h2>
+        <p>Llámanos o escríbenos por WhatsApp. Te atendemos personalmente y te contamos lo que necesites.</p>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="https://wa.me/34645489887" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn btn-outline" href="tel:+34645489887">Llamar</a>
+        </div>
+        <ul class="contact-details">
+          <li><b>Dirección</b>C. María la Talegona, Poniente Nte., 14005 Córdoba</li>
+          <li><b>Teléfono</b><a href="tel:+34645489887">645 48 98 87</a></li>
+          <li><b>Cómo llegar</b><a href="https://www.google.com/maps/search/?api=1&query=Autoservicio%20Lola%2C%20C.%20Mar%C3%ADa%20la%20Talegona%2C%20Poniente%20Nte.%2C%2014005%20C%C3%B3rdoba" target="_blank" rel="noopener">Abrir en Google Maps</a></li>
+        </ul>
+      </div>
+
+      <div class="map-card reveal d2">
+        <div>
+          <p class="eyebrow">Dónde estamos</p>
+          <p class="big">Te esperamos en Poniente Norte</p>
+          <p>En pleno barrio, con acceso fácil. Si vienes por primera vez, abre el mapa y llegas en un momento.</p>
+        </div>
+        <div class="map-placeholder" aria-label="Ubicación aproximada">
+          <div class="pin"><strong>Autoservicio Lola</strong>C. María la Talegona, Poniente Nte., 14005 Córdoba</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-row">
+    <p>© Autoservicio Lola · C. María la Talegona, Poniente Nte., 14005 Córdoba<br><span style="color:var(--ink-muted)">Web informativa. Para reservas o consultas, contacta directamente por teléfono o WhatsApp.</span></p>
+    <div class="footer-links">
+      <a href="tel:+34645489887">Llamar</a>
+      <a href="https://wa.me/34645489887" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://www.google.com/maps/search/?api=1&query=Autoservicio%20Lola%2C%20C.%20Mar%C3%ADa%20la%20Talegona%2C%20Poniente%20Nte.%2C%2014005%20C%C3%B3rdoba" target="_blank" rel="noopener">Cómo llegar</a>
+    </div>
+  </div>
+</footer>
+
+<a class="mobile-cta" href="https://wa.me/34645489887" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+<script src="script.js"></script>
+</body>
+</html>
