@@ -32,6 +32,7 @@ p{margin:0 0 1em} h1,h2,h3{margin:0;font-weight:400}
 .site-header.hide{transform:translateY(-105%)}
 .nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}
 .brand{display:inline-flex;align-items:center;gap:12px;font-family:var(--serif);font-size:24px;letter-spacing:-.01em}
+.brand-logo{height:52px;width:auto;max-width:min(260px,52vw);display:block}
 .brand-mark{width:40px;height:40px;border-radius:50%;background:var(--accent-2);border:1px solid rgba(47,42,40,.08);
   display:grid;place-items:center;font-family:var(--serif);font-size:20px;color:var(--accent-deep);flex:0 0 40px}
 .nav-links{display:flex;align-items:center;gap:26px;font-size:15px;color:var(--ink-soft)}
@@ -63,8 +64,8 @@ h1 em{font-style:italic;color:var(--accent-deep)}
 .hero-card{background:#fffdfb;border:1px solid rgba(47,42,40,.08);border-radius:28px;padding:34px 30px;
   box-shadow:var(--shadow);position:relative}
 .hero-card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:28px;padding-bottom:24px;border-bottom:1px solid var(--line)}
-.hero-card .big-mark{width:72px;height:72px;border-radius:22px;background:var(--accent-2);display:grid;place-items:center;
-  font-family:var(--serif);font-size:34px;color:var(--accent-deep);border:1px solid rgba(47,42,40,.06)}
+.hero-card .big-mark{width:132px;height:74px;border-radius:16px;background:#fff;display:grid;place-items:center;
+  border:1px solid rgba(47,42,40,.08);overflow:hidden;padding:6px}
 .hero-card .badge{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-deep);
   background:var(--accent-2);padding:8px 12px;border-radius:999px}
 .info-list{list-style:none;margin:0;padding:0;display:grid;gap:16px}
