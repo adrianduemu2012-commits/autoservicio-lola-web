@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="90" viewBox="0 0 320 90" role="img" aria-label="Autoservicio Lola">
-  <defs>
-    <style>
-      .n { font: 700 22px 'DM Serif Display', Georgia, 'Times New Roman', serif; fill: #33382b; }
-      .s { font: 600 10px 'Source Sans 3', Arial, sans-serif; fill: #33382b; letter-spacing: 2px; opacity:.72; }
-    </style>
-  </defs>
+  <defs><style>
+    .n { font: 700 21px 'DM Serif Display', Georgia, 'Times New Roman', serif; fill: #33382b; }
+    .s { font: 600 9px 'Source Sans 3', Arial, sans-serif; fill: #33382b; letter-spacing: 2.2px; opacity:.68; }
+  </style></defs>
   <rect x="2" y="10" width="70" height="70" rx="20" fill="#eef3e5" stroke="#b9c99a" stroke-width="1.5"/>
-  <path d="M12 4l7 3v5c0 4-3 7-7 8-4-1-7-4-7-8V7l7-3z" fill="none" stroke="#33382b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(17,25) scale(1.65)"/>
-  <text class="n" x="86" y="44">Autoservicio Lola</text>
-  
-  <text class="s" x="86" y="66">TIENDA DE ALIMENTACIÓN</text>
+  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#33382b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 20c-3.5 0-6.5-2.8-6.5-6.3C5.5 9.8 8.5 7 12 7s6.5 2.8 6.5 6.7c0 3.5-3 6.3-6.5 6.3Z"/>
+        <path d="M12 7c0-2 .8-3.5 2.5-4.5"/><path d="M12 4c-1.2-.8-2.6-1-4-.5 0 1.6.8 2.8 2.2 3.5"/>
+        <path d="M9 13.5c.6 1.2 1.7 1.8 3 1.8s2.4-.6 3-1.8"/></g></g>
+  <text class="n" x="86" y="38">Autoservicio</text><text class="n" x="86" y="60">Lola</text>
+  <text class="s" x="86" y="78">ALIMENTACIÓN Y MERCADO</text>
 </svg>
