@@ -12,18 +12,19 @@
 <link rel="stylesheet" href="styles.css">
 <style>
   :root{--accent:#b9c99a;--accent-2:#eef3e5;--wash:#f8faf5;--accent-deep:#33382b;}
-  .eyebrow,.hero-note span,.point-mark,.service-num{color:var(--accent-deep)}
+  .hero-note span,.point-mark{color:var(--accent-deep)}
   .hero-note span{background:var(--accent)}
 </style>
   <link rel="icon" href="logo.svg" type="image/svg+xml">
 </head>
 <body>
+<a class="skip-link" href="#inicio">Saltar al contenido</a>
 <div class="progress" id="progressBar" aria-hidden="true"></div>
 
 <header class="site-header">
   <div class="nav container">
     <a class="brand" href="#inicio"><img class="brand-logo" src="logo.svg" alt="Logo de Autoservicio Lola"></a>
-    <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks"><svg class="ico-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="ico-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
     <nav class="nav-links" id="navLinks">
       <a href="#servicios">Servicios</a>
       <a href="#sobre">El local</a>
@@ -33,11 +34,10 @@
   </div>
 </header>
 
-<main id="inicio">
+<main id="inicio" tabindex="-1">
   <section class="hero">
     <div class="container hero-grid">
       <div class="hero-copy reveal">
-        <p class="eyebrow">Poniente Norte · Córdoba</p>
         <h1>Producto fresco, <em>de los de siempre</em>.</h1>
         <p class="hero-lead">Fruta, verdura, carne y despensa de calidad, seleccionadas cada día y con el trato de mercado de barrio.</p>
         <div class="hero-actions">
@@ -53,9 +53,9 @@
           <div class="badge">Alimentación y mercado</div>
         </div>
         <ul class="info-list">
-          <li><span class="ico">📍</span><div><strong>Dirección</strong>C. María la Talegona, Poniente Nte., 14005 Córdoba</div></li>
-          <li><span class="ico">📞</span><div><strong>Teléfono</strong><a href="tel:+34645489887">645 48 98 87</a></div></li>
-          <li><span class="ico">🕒</span><div><strong>Horario</strong>Llámanos o escríbenos y te confirmamos el horario.</div></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10c0 5.5-8 12-8 12s-8-6.5-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg></span><div><strong>Dirección</strong>C. María la Talegona, Poniente Nte., 14005 Córdoba</div></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.6 3.5h3l1.4 3.6-2 1.4a12.5 12.5 0 0 0 6.5 6.5l1.4-2 3.6 1.4v3a2 2 0 0 1-2.2 2C10.5 19.4 4.6 13.5 4.4 5.7a2 2 0 0 1 2.2-2.2Z"/></svg></span><div><strong>Teléfono</strong><a href="tel:+34645489887">645 48 98 87</a></div></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.3 2"/></svg></span><div><strong>Horario</strong>Llámanos o escríbenos y te confirmamos el horario.</div></li>
         </ul>
       </aside>
     </div>
@@ -75,30 +75,25 @@
   <section class="section" id="servicios">
     <div class="container">
       <div class="section-head reveal">
-        <p class="eyebrow">Lo que hacemos</p>
         <h2>Servicios para el <em>día a día</em></h2>
         <p>Lo esencial, bien hecho. Si tienes alguna consulta, escríbenos y te respondemos lo antes posible.</p>
       </div>
       <div class="services-grid">
         <article class="service reveal d1">
-          <div class="service-num">01</div>
           <h3>Producto fresco diario</h3>
-          <p>Un servicio cercano, con atención tranquila y el cuidado que se nota en los detalles.</p>
+          <p>Fruta y verdura seleccionadas cada día, a simple vista.</p>
         </article>
         <article class="service reveal d2">
-          <div class="service-num">02</div>
           <h3>Selección y corte a medida</h3>
-          <p>Un servicio cercano, con atención tranquila y el cuidado que se nota en los detalles.</p>
+          <p>Te lo preparamos al peso y como lo necesites para casa.</p>
         </article>
         <article class="service reveal d3">
-          <div class="service-num">03</div>
           <h3>Despensa y comestibles</h3>
-          <p>Un servicio cercano, con atención tranquila y el cuidado que se nota en los detalles.</p>
+          <p>Lo de siempre para llenar la despensa sin dar mil vueltas.</p>
         </article>
         <article class="service reveal d4">
-          <div class="service-num">04</div>
           <h3>Atención personalizada</h3>
-          <p>Un servicio cercano, con atención tranquila y el cuidado que se nota en los detalles.</p>
+          <p>Si buscas algo concreto, pregúntanos y te lo buscamos.</p>
         </article>
       </div>
     </div>
@@ -107,31 +102,30 @@
   <section class="section section-alt" id="sobre">
     <div class="container about-wrap">
       <div class="about-panel reveal">
-        <p class="eyebrow">Cerca de ti</p>
         <h2>Un sitio de barrio, <em>de confianza</em></h2>
         <p>Estamos en Poniente Norte, para que tengas cerca un sitio donde te atiendan bien y sin complicaciones.</p>
         <p>Nos gusta hacer las cosas con calma, explicar lo que haga falta y que salgas con la sensación de haber elegido bien.</p>
       </div>
       <div class="about-points">
           <div class="point reveal d1">
-            <div class="point-mark">1</div>
+            <div class="point-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
             <div>
               <h3>Te acercas al local</h3>
-              <p>Te atendemos con claridad y sin prisas, para que sepas en todo momento qué esperar.</p>
+              <p>Pasa por la tienda y mira lo que ha llegado hoy.</p>
             </div>
           </div>
           <div class="point reveal d2">
-            <div class="point-mark">2</div>
+            <div class="point-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
             <div>
               <h3>Eliges lo más fresco</h3>
-              <p>Te atendemos con claridad y sin prisas, para que sepas en todo momento qué esperar.</p>
+              <p>Escoges a tu gusto, con la cantidad justa.</p>
             </div>
           </div>
           <div class="point reveal d3">
-            <div class="point-mark">3</div>
+            <div class="point-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
             <div>
               <h3>Sales con lo justo y bueno</h3>
-              <p>Te atendemos con claridad y sin prisas, para que sepas en todo momento qué esperar.</p>
+              <p>Compra de barrio, sin complicaciones y con trato directo.</p>
             </div>
           </div>
       </div>
@@ -141,7 +135,6 @@
   <section class="section" id="contacto">
     <div class="container contact-wrap">
       <div class="contact-card reveal">
-        <p class="eyebrow">Contacto</p>
         <h2>Estamos <em>a un mensaje</em></h2>
         <p>Llámanos o escríbenos por WhatsApp. Te atendemos personalmente y te contamos lo que necesites.</p>
         <div class="contact-actions">
@@ -157,7 +150,6 @@
 
       <div class="map-card reveal d2">
         <div>
-          <p class="eyebrow">Dónde estamos</p>
           <p class="big">Te esperamos en Poniente Norte</p>
           <p>En pleno barrio, con acceso fácil. Si vienes por primera vez, abre el mapa y llegas en un momento.</p>
         </div>
@@ -171,7 +163,7 @@
 
 <footer>
   <div class="container footer-row">
-    <p>© Autoservicio Lola · C. María la Talegona, Poniente Nte., 14005 Córdoba<br><span style="color:var(--ink-muted)">Web informativa. Para reservas o consultas, contacta directamente por teléfono o WhatsApp.</span></p>
+    <p>© Autoservicio Lola · C. María la Talegona, Poniente Nte., 14005 Córdoba<br><span style="color:var(--ink-muted)">Web informativa. Para reservas o consultas, contacta directamente por teléfono o WhatsApp.<span class="template-note">Plantilla de ejemplo editable: textos, fotos, servicios y logo se pueden adaptar.</span></span></p>
     <div class="footer-links">
       <a href="tel:+34645489887">Llamar</a>
       <a href="https://wa.me/34645489887" target="_blank" rel="noopener">WhatsApp</a>
