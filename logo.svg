@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="90" viewBox="0 0 320 90" role="img" aria-label="Autoservicio Lola">
+  <defs>
+    <style>
+      .n { font: 700 22px 'DM Serif Display', Georgia, 'Times New Roman', serif; fill: #33382b; }
+      .s { font: 600 10px 'Source Sans 3', Arial, sans-serif; fill: #33382b; letter-spacing: 2px; opacity:.72; }
+    </style>
+  </defs>
+  <rect x="2" y="10" width="70" height="70" rx="20" fill="#eef3e5" stroke="#b9c99a" stroke-width="1.5"/>
+  <path d="M12 4l7 3v5c0 4-3 7-7 8-4-1-7-4-7-8V7l7-3z" fill="none" stroke="#33382b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(17,25) scale(1.65)"/>
+  <text class="n" x="86" y="44">Autoservicio Lola</text>
+  
+  <text class="s" x="86" y="66">TIENDA DE ALIMENTACIÓN</text>
+</svg>
