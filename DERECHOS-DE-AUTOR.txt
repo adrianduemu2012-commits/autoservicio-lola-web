@@ -1,0 +1,19 @@
+DERECHOS DE AUTOR — TODOS LOS DERECHOS RESERVADOS
+
+Copyright (c) 2026 adrianduemu2012-commits (titular)
+
+Este repositorio y todo lo que contiene (código HTML, CSS, JavaScript, diseño,
+textos, imágenes, documentación y archivos de configuración) son de mi propiedad.
+
+SI YO NO DOY MI CONSENTIMIENTO EXPRESO Y POR ESCRITO PARA USAR ESTE CÓDIGO,
+NO SE PUEDE USAR. El hecho de que este repositorio sea público no concede ninguna
+licencia ni permiso de uso, copia o reutilización.
+
+Sin mi consentimiento escrito previo queda prohibido: usar, copiar, clonar,
+descargar, reproducir, distribuir, modificar, publicar, vender o crear obras
+derivadas, totales o parciales, incluida la copia idéntica de cualquiera de las
+webs o de sus archivos.
+
+Cualquier uso autorizado se limita estrictamente a lo que yo indique por escrito.
+Para solicitar permiso: contactar con el titular a través de GitHub
+(adrianduemu2012-commits).
